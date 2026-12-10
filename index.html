@@ -62,6 +62,20 @@ body{background:radial-gradient(ellipse at 75% 13%,rgba(99,77,151,.22),transpare
 .developer-item strong{font:600 9px var(--display);color:#e1dcf5}
 .developer-info a:hover strong{color:#e6afd5}
 @media(max-width:760px){.footer-primary{display:grid;grid-template-columns:1fr 1fr;gap:12px}.footer-copy{grid-column:1;grid-row:2}.footer-price{grid-column:2;grid-row:1;text-align:right}.copyright{grid-column:2;grid-row:2;text-align:right}.developer-info{display:grid;grid-template-columns:1fr 1fr;gap:17px 12px}.developer-item strong{font-size:8px}}
+
+.download-section{padding:0 0 100px}
+.download-card{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;padding:34px 38px;border:1px solid rgba(218,215,255,.17);border-radius:22px;background:radial-gradient(ellipse at 90% 15%,rgba(113,95,177,.2),transparent 42%),linear-gradient(135deg,rgba(31,34,66,.96),rgba(23,38,59,.96));box-shadow:0 18px 50px rgba(3,5,22,.22)}
+.download-card:after{content:"";position:absolute;width:210px;height:210px;right:155px;top:-155px;border:1px solid rgba(218,215,255,.12);border-radius:50%;box-shadow:0 0 0 24px rgba(218,215,255,.025),0 0 0 50px rgba(218,215,255,.02);pointer-events:none}
+.download-copy,.download-action{position:relative;z-index:1}
+.download-copy h2{font-size:clamp(30px,4vw,44px);letter-spacing:-2px;margin:17px 0 10px}
+.download-copy>p{max-width:530px;margin:0;color:#b3b1cb;font-size:12px;line-height:1.8}
+.download-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+.download-meta span{padding:6px 10px;border:1px solid rgba(218,215,255,.15);border-radius:20px;color:#c3bfdc;font-size:9px}
+.download-action{min-width:205px;text-align:center}
+.download-button{width:100%;justify-content:space-between;gap:16px;background:#7463ae}
+.download-button:hover{background:#8a77c4}
+.download-action small{display:block;margin-top:11px;color:#a19fbb;font-size:9px;line-height:1.5}
+@media(max-width:760px){.download-section{padding-bottom:76px}.download-card{grid-template-columns:1fr;gap:24px;padding:27px 22px}.download-copy h2{font-size:35px;letter-spacing:-1.8px}.download-copy>p{font-size:11px}.download-action{min-width:0;text-align:left}.download-button{max-width:100%}}
   </style>
   <script>
 const scene = document.querySelector('#liveScene');
@@ -142,6 +156,7 @@ document.querySelector('#year').textContent = new Date().getFullYear();
       <a href="#pengalaman">Pengalaman</a>
       <a href="#fitur">Fitur</a>
       <a href="#review">Galeri</a>
+      <a href="#download">Download</a>
       <a href="#harga">Harga</a>
       <a href="https://zenmotion-license-api.antoyusri021.workers.dev/admin" target="_blank" rel="noopener noreferrer">Lisensi <span aria-hidden="true">↗</span></a>
     </nav>
@@ -213,6 +228,21 @@ document.querySelector('#year').textContent = new Date().getFullYear();
         <figure class="gallery-item"><div class="gallery-frame image-slot"><img src="gambar2.jpg" alt="Animasi ZenMotion, gambar 2" loading="lazy"></div></figure>
         <figure class="gallery-item"><div class="gallery-frame image-slot"><img src="gambar3.jpg" alt="Animasi ZenMotion, gambar 3" loading="lazy"></div></figure>
         <figure class="gallery-item"><div class="gallery-frame image-slot"><img src="gambar4.jpg" alt="Animasi ZenMotion, gambar 4" loading="lazy"></div></figure>
+      </div>
+    </section>
+
+    <section class="download-section section-wrap" id="download" aria-labelledby="download-title">
+      <div class="download-card">
+        <div class="download-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Aplikasi desktop</div>
+          <h2 id="download-title">ZenMotion untuk <em>Windows.</em></h2>
+          <p>Unduh aplikasi ZenMotion untuk Windows dan siapkan pengalaman live interaktif langsung dari desktop.</p>
+          <div class="download-meta"><span>Windows</span><span>Aplikasi portable</span><span>Paket ZIP</span></div>
+        </div>
+        <div class="download-action">
+          <a class="button download-button" href="https://github.com/antoyusri021-debug/webdevzenmotion/releases/tag/v1.0.0" target="_blank" download><span>Unduh versi portable</span><span aria-hidden="true">↓</span></a>
+          <small>Paket aplikasi portable untuk Windows</small>
+        </div>
       </div>
     </section>
 
